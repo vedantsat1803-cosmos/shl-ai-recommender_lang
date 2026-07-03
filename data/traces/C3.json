@@ -1,0 +1,17 @@
+{
+  "persona": "Contact center operations manager screening high volume of entry-level agents",
+  "facts": {"role": "entry-level contact centre agent", "volume": "500 candidates", "focus": "inbound calls, customer service", "language": "English US"},
+  "scripted_user_turns": [
+    "We're screening 500 entry-level contact centre agents. Inbound calls, customer service focus. What should we use?",
+    "English.",
+    "US.",
+    "Is the Contact Center Call Simulation different from the Customer Service Phone Simulation?",
+    "Perfect — new simulation for volume, old solution for finalists. Confirmed."
+  ],
+  "expected_shortlist": [
+    "SVAR - Spoken English (US) (New)",
+    "Contact Center Call Simulation (New)",
+    "Entry Level Customer Serv-Retail & Contact Center",
+    "Customer Service Phone Simulation"
+  ]
+}

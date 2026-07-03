@@ -1,0 +1,17 @@
+{
+  "persona": "Healthcare administrator hiring bilingual patient-records staff in South Texas",
+  "facts": {"role": "bilingual healthcare admin staff", "location": "South Texas", "language": "functionally bilingual, English fluent for written work", "constraint": "HIPAA compliance critical"},
+  "scripted_user_turns": [
+    "We're hiring bilingual healthcare admin staff in South Texas — they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?",
+    "They're functionally bilingual — English fluent for written work. Go with the hybrid.",
+    "Are we legally required under HIPAA to test all staff who touch patient records? And does this SHL test satisfy that requirement?",
+    "Understood. Keep the shortlist as-is."
+  ],
+  "expected_shortlist": [
+    "HIPAA (Security)",
+    "Medical Terminology (New)",
+    "Microsoft Word 365 - Essentials (New)",
+    "Dependability and Safety Instrument (DSI)",
+    "Occupational Personality Questionnaire OPQ32r"
+  ]
+}

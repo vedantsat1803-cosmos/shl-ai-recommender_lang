@@ -1,0 +1,16 @@
+{
+  "persona": "Engineering hiring manager for a senior Rust backend engineer role",
+  "facts": {"role": "senior Rust engineer", "domain": "high-performance networking infrastructure", "seniority": "senior IC"},
+  "scripted_user_turns": [
+    "I'm hiring a senior Rust engineer for high-performance networking infrastructure. What assessments should I use?",
+    "Yes, go ahead. Should I also add a cognitive test for this level?",
+    "That works. Thanks."
+  ],
+  "expected_shortlist": [
+    "Smart Interview Live Coding",
+    "Linux Programming (General)",
+    "Networking and Implementation (New)",
+    "SHL Verify Interactive G+",
+    "Occupational Personality Questionnaire OPQ32r"
+  ]
+}

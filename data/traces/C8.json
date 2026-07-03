@@ -1,0 +1,16 @@
+{
+  "persona": "Office manager screening admin assistants for daily Excel/Word use",
+  "facts": {"role": "admin assistant", "needs": "Excel and Word daily use", "constraint": "quick screen, time-constrained"},
+  "scripted_user_turns": [
+    "I need to quickly screen admin assistants for Excel and Word daily.",
+    "In that case, I am OK with adding a simulation - we want to capture the capabilties.",
+    "That's good."
+  ],
+  "expected_shortlist": [
+    "Microsoft Excel 365 (New)",
+    "Microsoft Word 365 (New)",
+    "MS Excel (New)",
+    "MS Word (New)",
+    "Occupational Personality Questionnaire OPQ32r"
+  ]
+}

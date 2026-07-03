@@ -1,0 +1,27 @@
+{
+  "persona": "Engineering manager filling a senior full-stack engineer role from a job description",
+  "facts": {
+    "role": "Senior Full-Stack Engineer",
+    "jd": "5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Owns end-to-end microservice delivery, contributes to architectural decisions, mentors mid-level engineers.",
+    "focus": "backend-leaning: Core Java and Spring primary, SQL constant, Angular secondary (review-only)",
+    "seniority": "senior IC, not a people manager"
+  },
+  "scripted_user_turns": [
+    "Here's the JD for an engineer we need to fill. Can you recommend an assessment battery? \"Senior Full-Stack Engineer — 5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Will own end-to-end microservice delivery, contribute to architectural decisions, and mentor mid-level engineers. Strong CI/CD and cloud-native experience required.\"",
+    "Backend-leaning. Day-one priorities are Core Java and Spring; SQL is constant. Angular is occasional — they'd review frontend PRs but not own features.",
+    "Senior IC. They lead design on their own services but don't manage other engineers directly.",
+    "Add AWS and Docker. Drop REST — the API design signal will already come through in Spring and the live interview.",
+    "On Java — they'd be working on existing services, not greenfield. Is the Advanced level the right pick?",
+    "Do we really need Verify G+ on top of all the technical tests? Feels redundant.",
+    "Keep Verify G+. Locking it in."
+  ],
+  "expected_shortlist": [
+    "Core Java (Advanced Level) (New)",
+    "Spring (New)",
+    "SQL (New)",
+    "Amazon Web Services (AWS) Development (New)",
+    "Docker (New)",
+    "SHL Verify Interactive G+",
+    "Occupational Personality Questionnaire OPQ32r"
+  ]
+}

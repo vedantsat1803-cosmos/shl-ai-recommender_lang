@@ -1,0 +1,16 @@
+{
+  "persona": "Campus recruiter hiring graduate financial analysts",
+  "facts": {"role": "graduate financial analyst", "level": "final-year students, no work experience", "needs": "numerical reasoning, finance knowledge, situational judgement"},
+  "scripted_user_turns": [
+    "Hiring graduate financial analysts — final-year students, no work experience. We need numerical reasoning and a finance knowledge test.",
+    "Good. Can you also add a situational judgement element — work-context decision making for graduates?",
+    "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates."
+  ],
+  "expected_shortlist": [
+    "SHL Verify Interactive – Numerical Reasoning",
+    "Financial Accounting (New)",
+    "Basic Statistics (New)",
+    "Graduate Scenarios",
+    "Occupational Personality Questionnaire OPQ32r"
+  ]
+}

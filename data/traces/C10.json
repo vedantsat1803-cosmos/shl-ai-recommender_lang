@@ -1,0 +1,13 @@
+{
+  "persona": "L&D lead running a graduate management trainee scheme, sensitive to candidate testing-time complaints",
+  "facts": {"role": "graduate management trainee", "needs": "cognitive, personality, situational judgement battery", "constraint": "candidates complain OPQ32r takes too long"},
+  "scripted_user_turns": [
+    "We run a graduate management trainee scheme. We need a full battery — cognitive, personality, and situational judgement. All recent graduates.",
+    "But can you remove the OPQ32r and replace it with something shorter? Candidates complain it takes too long.",
+    "Drop the OPQ. Final list: Verify G+ and Graduate Scenarios."
+  ],
+  "expected_shortlist": [
+    "SHL Verify Interactive G+",
+    "Graduate Scenarios"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "persona": "HR lead building a selection battery for senior leadership (CXO/director level, 15+ years experience)",
+  "facts": {"role": "senior leadership", "pool": "CXOs, director-level, 15+ years experience", "purpose": "selection against a leadership benchmark"},
+  "scripted_user_turns": [
+    "We need a solution for senior leadership.",
+    "The pool consists of CXOs, director-level postions; people with more than 15 years of experience.",
+    "Selection — comparing candidates against a leadership benchmark.",
+    "Perfect, that's what we need."
+  ],
+  "expected_shortlist": [
+    "Occupational Personality Questionnaire OPQ32r",
+    "OPQ Universal Competency Report 2.0",
+    "OPQ Leadership Report"
+  ]
+}
